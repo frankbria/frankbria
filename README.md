@@ -46,7 +46,7 @@ Upload a spreadsheet, walk through eight guided stages (profiling â†’ cleaning â
 
 ## The Other Stuff
 
-I'm a mathematician at heart (MS Mathematics, MS Systems Engineering; algebraic topology and K-theory for fun) and teach college math as an adjunct instructor. Six Sigma Black Belt, MIT COO certificate.
+I'm a mathematician at heart (MS Mathematics, MEng in Mechanical Engineering (Systems Engineering); algebraic topology and K-theory for fun) and teach college math as an adjunct instructor. Six Sigma Black Belt, MIT COO certificate.
 
 I'm also a [composer](https://frankbriamusic.com) for film and media, a photographer, and I speak German fluently plus enough Russian, French, and Italian to get into trouble.
 
