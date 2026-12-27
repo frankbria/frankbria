@@ -26,14 +26,16 @@ My working thesis: *code quality management starts with good requirements.* You 
 I write about this at **[Code & Context](https://lab.frankbria.com)** — AI-assisted development, proof over review, and building production-ready systems.
 
 ```bash
-pip install codeframe-ai
+uv tool install codeframe-ai        # the cf CLI
 ```
+
+PROOF9 also ships as a Claude Code plugin: `/plugin install proof9 --marketplace frankbria/codeframe`.
 
 ### [ralph-claude-code](https://github.com/frankbria/ralph-claude-code) — autonomous dev loops for Claude Code
 
 The project that started it all: continuous autonomous development cycles with intelligent exit detection, rate limiting, and circuit breakers. With long-running goals now native in Claude Code, the loop itself is largely solved. The open question is the one Ralph users kept running into: *how do you know what the agent shipped is actually right?* That's where my attention has moved — **PROOF9**. Start with [PROOF9: Review the Statement, Not the Proof](https://lab.frankbria.com/posts/proof9-review-the-statement-not-the-proof/).
 
-### [SheetPredict](https://github.com/frankbria/narrative-modeling-app) — machine learning for analysts, not ML engineers
+### [SheetPredict](https://github.com/frankbria/sheetpredict) — machine learning for analysts, not ML engineers
 
 Upload a spreadsheet, walk through eight guided stages (profiling → cleaning → feature selection → AutoML → evaluation → predictions → API deployment), with plain-language explanations at every step. Next.js + FastAPI.
 
